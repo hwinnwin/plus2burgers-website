@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Not Found - Carly's Food Vans</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, Cantarell,
+          'Noto Sans', Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+        background: #0f1012;
+        color: #f3f5f7;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+
+      .container {
+        max-width: 600px;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 8vw, 5rem);
+        margin: 0 0 1rem;
+        color: #e9b949;
+      }
+
+      h2 {
+        font-size: clamp(1.5rem, 4vw, 2rem);
+        margin: 0 0 1.5rem;
+        font-weight: 600;
+      }
+
+      p {
+        color: #b6c0cc;
+        line-height: 1.6;
+        margin: 0 0 2rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.85rem 1.35rem;
+        border-radius: 12px;
+        background: #e9b949;
+        color: #0f1012;
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .emoji {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <span class="emoji" role="img" aria-label="Food van">🚐</span>
+      <h1>404</h1>
+      <h2>Page Not Found</h2>
+      <p>
+        Looks like this page took a wrong turn. Our vans are out there serving up conscious food, but this page isn't on the menu.
+      </p>
+      <a href="/" class="btn">Take me home</a>
+    </div>
+  </body>
+</html>

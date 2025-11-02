@@ -1,0 +1,120 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "content"
+    label: "Website Content"
+    files:
+      - name: "copy"
+        label: "Website Copy"
+        file: "src/content/copy.ts"
+        fields:
+          - label: "Banner"
+            name: "bannerCopy"
+            widget: "object"
+            fields:
+              - { label: "Lead In", name: "leadIn", widget: "string" }
+              - { label: "Main Message", name: "body", widget: "text" }
+              - { label: "Closing", name: "closing", widget: "string" }
+              - { label: "Button Label", name: "ctaLabel", widget: "string" }
+              - { label: "Button Link", name: "ctaHref", widget: "string" }
+
+          - label: "Hero Section"
+            name: "heroCopy"
+            widget: "object"
+            fields:
+              - { label: "Kicker Text", name: "kicker", widget: "string" }
+              - { label: "Main Tagline", name: "tagline", widget: "string" }
+              - { label: "Subline", name: "subline", widget: "text" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Primary Button"
+                name: "primaryCta"
+                widget: "object"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Link", name: "href", widget: "string" }
+              - label: "Secondary Button"
+                name: "secondaryCta"
+                widget: "object"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Link", name: "href", widget: "string" }
+              - { label: "Background Image Alt Text", name: "backgroundAlt", widget: "string" }
+
+          - label: "About Section"
+            name: "aboutCopy"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Introduction", name: "intro", widget: "text" }
+              - { label: "Evolution Story", name: "evolution", widget: "text" }
+              - { label: "Current Story", name: "now", widget: "text" }
+              - { label: "Values Heading", name: "valuesHeading", widget: "string" }
+              - label: "Values"
+                name: "values"
+                widget: "list"
+                field: { label: "Value", name: "value", widget: "string" }
+              - { label: "Team Heading", name: "carlyHeading", widget: "string" }
+              - { label: "Team Bio", name: "carlyBio", widget: "text" }
+
+          - label: "Contact Information"
+            name: "hoursAndContacts"
+            widget: "object"
+            fields:
+              - { label: "Instagram Handle", name: "instagramHandle", widget: "string", hint: "Just the username, no @" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Phone", name: "phone", widget: "string" }
+              - label: "Hours"
+                name: "hours"
+                widget: "list"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Value", name: "value", widget: "string" }
+
+          - label: "Location"
+            name: "locations"
+            widget: "list"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Badge", name: "badge", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Address", name: "address", widget: "string" }
+              - { label: "Hours", name: "hours", widget: "string" }
+              - { label: "Map URL", name: "mapUrl", widget: "string" }
+              - label: "Notes"
+                name: "notes"
+                widget: "list"
+                field: { label: "Note", name: "note", widget: "string" }
+
+  - name: "menu"
+    label: "Menu Items"
+    folder: "src/data"
+    extension: "json"
+    format: "json"
+    create: false
+    slug: "menu"
+    fields:
+      - label: "Menu Items"
+        name: "items"
+        widget: "list"
+        fields:
+          - { label: "ID", name: "id", widget: "number" }
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
+          - { label: "Price", name: "price", widget: "number", value_type: "float" }
+          - { label: "Van", name: "van", widget: "string" }
+          - label: "Image"
+            name: "image"
+            widget: "object"
+            fields:
+              - { label: "URL", name: "url", widget: "string" }
+              - { label: "Alt Text", name: "alt", widget: "string" }
+          - label: "Tags"
+            name: "tags"
+            widget: "select"
+            multiple: true
+            options: ["vegan", "vegetarian", "gluten-free", "contains-gluten", "contains-dairy", "contains-eggs", "spicy"]

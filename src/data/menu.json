@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "name": "The Classic Plus",
+    "description": "Angus beef patty, crisp lettuce, ripe tomato, pickles, signature sauce on a toasted bun.",
+    "price": 14.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+      "alt": "Classic beef burger with fresh vegetables"
+    },
+    "tags": [
+      "contains-gluten",
+      "contains-dairy"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Double Trouble",
+    "description": "Two beef patties, melted cheese, caramelized onions, special sauce, sesame bun.",
+    "price": 18.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=900&q=80",
+      "alt": "Double patty burger with cheese"
+    },
+    "tags": [
+      "contains-gluten",
+      "contains-dairy"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "The Spicy One",
+    "description": "Beef patty, pepper jack cheese, jalapenos, chipotle mayo, crispy onion rings.",
+    "price": 16.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=900&q=80",
+      "alt": "Spicy burger with jalapenos and onion rings"
+    },
+    "tags": [
+      "contains-gluten",
+      "contains-dairy",
+      "spicy"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Mushroom Swiss",
+    "description": "Beef patty, sautéed mushrooms, Swiss cheese, garlic aioli on brioche.",
+    "price": 17.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=900&q=80",
+      "alt": "Gourmet burger with mushrooms and Swiss cheese"
+    },
+    "tags": [
+      "contains-gluten",
+      "contains-dairy"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "BBQ Bacon Burger",
+    "description": "Beef patty, crispy bacon, BBQ sauce, cheddar, fried egg, toasted brioche.",
+    "price": 18.5,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=80",
+      "alt": "BBQ bacon burger with fried egg"
+    },
+    "tags": [
+      "contains-gluten",
+      "contains-dairy",
+      "contains-eggs"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Veggie Delight",
+    "description": "House-made veggie patty, avocado, sprouts, tomato, herb mayo on whole grain bun.",
+    "price": 15.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=900&q=80",
+      "alt": "Vegetarian burger with fresh vegetables"
+    },
+    "tags": [
+      "vegetarian",
+      "contains-gluten"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Chicken Crunch",
+    "description": "Crispy fried chicken, coleslaw, pickles, comeback sauce on potato bun.",
+    "price": 16.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=80",
+      "alt": "Crispy fried chicken burger"
+    },
+    "tags": [
+      "contains-gluten",
+      "contains-dairy"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Loaded Fries",
+    "description": "Crispy fries topped with cheese sauce, bacon bits, spring onions, sour cream.",
+    "price": 10.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1630384082596-cb7c5fe59f87?auto=format&fit=crop&w=900&q=80",
+      "alt": "Loaded fries with cheese and toppings"
+    },
+    "tags": [
+      "contains-dairy",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Onion Rings",
+    "description": "Beer-battered onion rings, crispy and golden, served with ranch dipping sauce.",
+    "price": 8.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=900&q=80",
+      "alt": "Crispy golden onion rings"
+    },
+    "tags": [
+      "vegetarian",
+      "contains-gluten",
+      "contains-dairy"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chocolate Shake",
+    "description": "Thick and creamy chocolate milkshake topped with whipped cream.",
+    "price": 7.0,
+    "van": "Plus 2 Burgers",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=900&q=80",
+      "alt": "Chocolate milkshake with whipped cream"
+    },
+    "tags": [
+      "contains-dairy",
+      "gluten-free"
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plus 2 Burgers — Fresh Ingredients, Bold Flavors</title>
+    <meta
+      name="description"
+      content="Burgers made with heart by Amir and Ali. Fresh ingredients, bold flavors, and positive energy. Open Mon-Thu 12pm-11pm, Fri-Sun 12pm-12am."
+    />
+    <meta name="theme-color" content="#FFD700" />
+    <link rel="canonical" href="https://plus2burgers.com/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Plus 2 Burgers — Fresh Ingredients, Bold Flavors" />
+    <meta
+      property="og:description"
+      content="Burgers made with heart by Amir and Ali. Fresh ingredients daily, bold creative flavors, positive vibes always."
+    />
+    <meta property="og:url" content="https://plus2burgers.com/" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Plus 2 Burgers — Fresh Ingredients, Bold Flavors" />
+    <meta
+      name="twitter:description"
+      content="High vibrational burgers from Amir and Ali. Fresh ingredients, bold flavors, made with heart."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Plus 2 Burgers",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80",
+        "url": "https://plus2burgers.com/",
+        "email": "plus2burgers@gmail.com",
+        "telephone": "+61 XXX XXX XXX",
+        "priceRange": "$$",
+        "servesCuisine": ["Burgers", "American", "Fast Casual"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Melbourne",
+          "addressRegion": "VIC",
+          "addressCountry": "AU"
+        },
+        "sameAs": [
+          "https://instagram.com/plus2burgers"
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+            "opens": "12:00",
+            "closes": "23:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Friday", "Saturday", "Sunday"],
+            "opens": "12:00",
+            "closes": "00:00"
+          }
+        ]
+      }
+    </script>
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+        window.netlifyIdentity.init();
+      }
+    </script>
+  </body>
+</html>
