@@ -71,7 +71,8 @@ const AdminLogin: React.FC = () => {
         </div>
       ) : (
         <button onClick={handleLogin} className="admin-login-btn login-btn">
-          🔐 Owner Login
+          <span style={{ fontSize: '1.1em', marginRight: '0.5rem' }}>✨</span>
+          Owner Portal
         </button>
       )}
     </div>
